@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "首页",
+    "about": "关于我们",
+    "services": "服务项目",
+    "contact": "联系我们",
+    "privacy": "隐私政策",
+    "blog": "博客"
+  },
+  "home": {
+    "hero": {
+      "title": "开启您的心理健康之旅",
+      "highlight": "心理健康",
+      "description": "专业的心理咨询服务，帮助您应对生活挑战，寻找内心平静，并在安全、支持性的环境中实现个人成长。",
+      "getStarted": "立即开始",
+      "viewServices": "查看所有服务"
+    },
+    "services": {
+      "title": "我们的服务",
+      "description": "旨在满足您独特需求的全面心理服务",
+      "viewAll": "查看所有服务"
+    },
+    "testimonials": {
+      "title": "客户评价",
+      "description": "来自真实客户的真实心声",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "准备好迈出第一步了吗？",
+      "description": "立即联系我们预约咨询，开启您的心理健康之旅。",
+      "button": "联系我们"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "关于 TJ 心理咨询",
+      "description": "致力于帮助您实现心理健康和个人成长"
+    },
+    "story": {
+      "title": "我们的故事",
+      "paragraph1": "TJ 心理咨询始于对心理健康倡导的热情，已为社区服务超过 10 年。我们相信每个人都应该获得优质的心理支持。",
+      "paragraph2": "我们的方法结合了循证治疗技术与真诚的同理心和理解。我们创造一个安全、无偏见的空间，让您可以公开讨论您的疑虑并寻求积极的变化。",
+      "paragraph3": "无论您是面临焦虑、抑郁、情感关系挑战，还是仅仅寻求个人成长，我们都会一路支持您。"
+    },
+    "approach": {
+      "title": "我们的方法",
+      "description": "我们相信以人为本的整体心理健康方法",
+      "evidenceBased": {
+        "title": "循证治疗",
+        "description": "我们使用经过科学验证的治疗方法，量身定制以满足您的独特需求。"
+      },
+      "compassionateCare": {
+        "title": "同理关怀",
+        "description": "我们提供温馨、支持性的环境，让您感到被倾听和被理解。"
+      },
+      "personalizedTreatment": {
+        "title": "个性化治疗",
+        "description": "每位客户都会根据其具体目标获得定制化的治疗方案。"
+      }
+    },
+    "credentials": {
+      "title": "专业资质",
+      "phd": {
+        "title": "临床心理学博士",
+        "subtitle": "专业研究大学"
+      },
+      "licensed": {
+        "title": "执业临床心理学家",
+        "subtitle": "州委员会执照 #12345"
+      },
+      "cbt": {
+        "title": "认证认知行为治疗师",
+        "subtitle": "CBT 认证委员会"
+      },
+      "experience": {
+        "title": "10 年以上经验",
+        "subtitle": "服务于多元化的客户群体"
+      }
+    },
+    "whyChooseUs": {
+      "title": "为什么选择我们？",
+      "confidential": "保密且安全的咨询环节",
+      "flexible": "灵活的预约安排",
+      "virtual": "提供面对面及远程咨询",
+      "insurance": "接受大多数保险计划"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "我们的服务",
+      "description": "旨在满足您独特需求的专业心理服务",
+      "whatToExpect": {
+        "title": "您可以期待什么",
+        "description": "在您的第一次访问中，我们将进行全面的评估，以便深入了解您的需求。"
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "预约",
+          "description": "通过在线或电话预约您的咨询"
+        },
+        "step2": {
+          "number": "2",
+          "title": "见面",
+          "description": "通过面对面或远程参加您的首次咨询"
+        },
+        "step3": {
+          "number": "3",
+          "title": "评估",
+          "description": "我们会了解您的目标并制定计划"
+        },
+        "step4": {
+          "number": "4",
+          "title": "成长",
+          "description": "开启您的心理健康之旅"
+        }
+      },
+      "cta": {
+        "title": "准备好开始您的旅程了吗？",
+        "description": "立即联系我们预约咨询，迈向更好心理健康的第一步。",
+        "button": "联系我们"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "联系我们",
+      "description": "我们很乐意听到您的声音。联系我们，开启心理健康之旅。"
+    },
+    "getInTouch": {
+      "title": "与我们联系",
+      "description": "无论您是准备预约还是对我们的服务有疑问，请随时与我们联系。我们随时为您提供帮助。"
+    },
+    "contactInfo": {
+      "email": {
+        "title": "电子邮件",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "办公时间",
+        "weekdays": "周一至周五: 9:00 AM - 6:00 PM",
+        "saturday": "周六: 需预约",
+        "sunday": "周日: 休息"
+      },
+      "location": {
+        "title": "办公地址",
+        "address": "健康路 123 号, 100 室",
+        "cityState": "城市, 州 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "给我们留言",
+      "emailLabel": "您的电子邮件",
+      "emailButton": "点击给我们发邮件",
+      "note": "注：如需紧急协助，请直接发送电子邮件。我们通常会在 24-48 个工作小时内回复。"
+    },
+    "faq": {
+      "title": "常见问题解答",
+      "schedule": {
+        "question": "如何预约咨询？",
+        "answer": "只需通过 abc@tj.com 发送电子邮件，告知我们您方便的时间，我们会在 24-48 小时内给您回复。"
+      },
+      "virtual": {
+        "question": "你们提供远程咨询吗？",
+        "answer": "是的！我们提供面对面和远程视频咨询，以满足您的需求和偏好。"
+      },
+      "firstSession": {
+        "question": "第一次咨询会是什么样的？",
+        "answer": "第一次咨询是一次评估，我们会讨论您的顾虑、目标和背景，从而制定个性化的治疗计划。"
+      },
+      "confidentiality": {
+        "question": "我的信息是保密的吗？",
+        "answer": "当然。所有客户信息都是严格保密的，并受到 HIPAA 准则的保护。"
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "隐私政策",
+      "description": "您的隐私对我们至关重要。本政策说明了我们如何保护您的信息。"
+    },
+    "sections": {
+      "section1": {
+        "title": "1. 我们收集的信息",
+        "intro": "我们收集您直接向我们提供的信息，例如：",
+        "list": [
+          "通过电子邮件或联系表单联系我们",
+          "预约咨询",
+          "使用我们的网站"
+        ],
+        "detail": "这可能包括您的姓名、电子邮件地址、电话号码以及您选择提供的任何其他信息。"
+      },
+      "section2": {
+        "title": "2. 我们如何使用您的信息",
+        "intro": "我们使用收集到的信息来：",
+        "list": [
+          "响应您的咨询并提供客户支持",
+          "安排和管理预约",
+          "就我们的服务与您进行沟通",
+          "改进我们的网站和服务",
+          "履行法律义务"
+        ]
+      },
+      "section3": {
+        "title": "3. 信息共享",
+        "text": "我们不会向外部第三方出售、交易或转让您的个人信息。我们可能会与协助我们运营网站和开展业务的服务提供商共享信息，只要这些提供商同意对这些信息进行保密。"
+      },
+      "section4": {
+        "title": "4. 数据安全",
+        "text": "我们采取适当的安全措施来保护您的个人信息。然而，任何互联网传输或电子存储的方法都不是 100% 安全的，因此我们无法保证绝对的安全。"
+      },
+      "section5": {
+        "title": "5. 您的权利",
+        "intro": "您有权：",
+        "list": [
+          "访问我们持有的关于您的个人信息",
+          "要求更正不准确的信息",
+          "要求删除您的个人信息",
+          "退订营销类通信"
+        ]
+      },
+      "section6": {
+        "title": "6. 第三方链接",
+        "text": "我们的网站可能包含指向第三方网站的链接。我们无法控制这些网站的内容或做法，并对其隐私政策不承担责任。"
+      },
+      "section7": {
+        "title": "7. 本政策的变更",
+        "text": "我们可能会不时更新此隐私政策。我们将通过在此页面发布新政策并更新“最后更新”日期来通知您任何更改。"
+      },
+      "section8": {
+        "title": "8. 联系我们",
+        "intro": "如果您对本隐私政策有任何疑问，请联系我们：",
+        "list": [
+          "电子邮件: abc@tj.com",
+          "地址: 健康路 123 号, 100 室, 城市, 州 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "最后更新: 2026 年 4 月"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "博客",
+      "description": "有关心理健康和身心健康的最新洞察与资源"
+    },
+    "pagination": {
+      "previous": "上一页",
+      "next": "下一页",
+      "of": "共"
+    }
+  },
+  "footer": {
+    "quickLinks": "快速链接",
+    "contact": "联系方式",
+    "copyright": "© {{year}} TJ 心理咨询. 保留所有权利。",
+    "email": "电子邮件: abc@tj.com",
+    "hours": "周一至周五: 9:00 AM - 6:00 PM",
+    "saturday": "周六: 需预约"
+  },
+  "common": {
+    "readMore": "阅读更多",
+    "learnMore": "了解更多",
+    "viewDetails": "查看详情",
+    "close": "关闭",
+    "openMenu": "打开菜单",
+    "closeMenu": "关闭菜单",
+    "search": "搜索",
+    "loading": "加载中...",
+    "noResults": "未找到结果",
+    "backToTop": "返回顶部",
+    "share": "分享",
+    "comments": "评论",
+    "postedOn": "发布于",
+    "byAuthor": "作者",
+    "tags": "标签",
+    "newsletter": "订阅通讯",
+    "subscribe": "订阅",
+    "subscribePlaceholder": "输入您的电子邮件",
+    "subscribeButton": "订阅",
+    "404": {
+      "title": "页面未找到",
+      "description": "抱歉，您查找的页面不存在。",
+      "home": "返回首页"
+    }
+  }
+}

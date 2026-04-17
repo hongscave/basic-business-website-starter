@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "Accueil",
+    "about": "À propos",
+    "services": "Services",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "blog": "Blog"
+  },
+  "home": {
+    "hero": {
+      "title": "Votre chemin vers le bien-être mental commence ici",
+      "highlight": "Bien-être mental",
+      "description": "Des services de conseil psychologique professionnel pour vous aider à naviguer dans les défis de la vie, trouver la paix intérieure et réaliser une croissance personnelle dans un environnement sûr et bienveillant.",
+      "getStarted": "Commencer",
+      "viewServices": "Voir tous les services"
+    },
+    "services": {
+      "title": "Nos services",
+      "description": "Des services psychologiques complets adaptés à vos besoins uniques",
+      "viewAll": "Voir tous les services"
+    },
+    "testimonials": {
+      "title": "Ce que disent nos clients",
+      "description": "Des histoires réelles de personnes réelles qui ont trouvé la guérison avec nous",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "Prêt à faire le premier pas ?",
+      "description": "Contactez-nous dès aujourd'hui pour planifier une consultation et commencer votre parcours vers le bien-être mental.",
+      "button": "Nous contacter"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "À propos de TJ Psychologue",
+      "description": "Dédié à vous aider à atteindre le bien-être mental et la croissance personnelle"
+    },
+    "story": {
+      "title": "Notre histoire",
+      "paragraph1": "Fondée avec une passion pour la défense de la santé mentale, TJ Psychologue Consultant sert notre communauté depuis plus de 10 ans. Nous croyons que chacun mérite un accès à un soutien psychologique de qualité.",
+      "paragraph2": "Notre approche combine des techniques thérapeutiques fondées sur des preuves avec une véritable empathie et compréhension. Nous créons un espace sûr et sans jugement où vous pouvez discuter ouvertement de vos préoccupations et travailler vers un changement significatif.",
+      "paragraph3": "Que vous soyez confronté à l'anxiété, à la dépression, à des défis relationnels ou que vous cherchiez simplement à vous développer personnellement, nous sommes là pour vous accompagner à chaque étape."
+    },
+    "approach": {
+      "title": "Notre approche",
+      "description": "Nous croyons en une approche holistique et centrée sur le client pour la santé mentale",
+      "evidenceBased": {
+        "title": "Basé sur les preuves",
+        "description": "Nous utilisons des méthodes thérapeutiques scientifiquement éprouvées, adaptées à vos besoins uniques."
+      },
+      "compassionateCare": {
+        "title": "Soins compatissants",
+        "description": "Nous offrons un environnement chaleureux et de soutien où vous vous sentez écouté et compris."
+      },
+      "personalizedTreatment": {
+        "title": "Traitement personnalisé",
+        "description": "Chaque client reçoit un plan de traitement personnalisé basé sur ses objectifs spécifiques."
+      }
+    },
+    "credentials": {
+      "title": "Titres et qualifications",
+      "phd": {
+        "title": "Doctorat en psychologie clinique",
+        "subtitle": "Université d'études professionnelles"
+      },
+      "licensed": {
+        "title": "Psychologue clinicien agréé",
+        "subtitle": "Licence du conseil d'État #12345"
+      },
+      "cbt": {
+        "title": "Thérapeute cognitivo-comportemental certifié",
+        "subtitle": "Conseil de certification TCC"
+      },
+      "experience": {
+        "title": "Plus de 10 ans d'expérience",
+        "subtitle": "Au service de populations clientes diverses"
+      }
+    },
+    "whyChooseUs": {
+      "title": "Pourquoi nous choisir ?",
+      "confidential": "Sessions confidentielles et sécurisées",
+      "flexible": "Planification flexible des rendez-vous",
+      "virtual": "Sessions en personne et virtuelles",
+      "insurance": "Acceptons la plupart des assurances"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Nos services",
+      "description": "Des services psychologiques professionnels adaptés à vos besoins uniques",
+      "whatToExpect": {
+        "title": "À quoi s'attendre",
+        "description": "Votre première visite sera une évaluation complète où nous apprendrons à vous connaître et comprendrons vos besoins."
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "Réserver",
+          "description": "Planifiez votre rendez-vous en ligne ou par téléphone"
+        },
+        "step2": {
+          "number": "2",
+          "title": "Rencontrer",
+          "description": "Participez à votre première séance en personne ou virtuellement"
+        },
+        "step3": {
+          "number": "3",
+          "title": "Évaluer",
+          "description": "Nous comprenons vos objectifs et élaborons un plan"
+        },
+        "step4": {
+          "number": "4",
+          "title": "Croissance",
+          "description": "Commencez votre parcours vers le bien-être mental"
+        }
+      },
+      "cta": {
+        "title": "Prêt à commencer votre parcours ?",
+        "description": "Contactez-nous aujourd'hui pour planifier une consultation et faire le premier pas vers une meilleure santé mentale.",
+        "button": "Nous contacter"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contactez-nous",
+      "description": "Nous serions ravis de vous entendre. Contactez-nous pour commencer votre parcours vers le bien-être mental."
+    },
+    "getInTouch": {
+      "title": "Prendre contact",
+      "description": "Que vous soyez prêt à prendre rendez-vous ou que vous ayez des questions sur nos services, n'hésitez pas à nous contacter. Nous sommes là pour vous aider."
+    },
+    "contactInfo": {
+      "email": {
+        "title": "E-mail",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "Horaires d'ouverture",
+        "weekdays": "Lundi - vendredi : 9h00 - 18h00",
+        "saturday": "Samedi : Sur rendez-vous",
+        "sunday": "Dimanche : Fermé"
+      },
+      "location": {
+        "title": "Localisation",
+        "address": "123 Rue du Bien-être, Bureau 100",
+        "cityState": "Ville, État 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "Envoyez-nous un message",
+      "emailLabel": "Votre e-mail",
+      "emailButton": "Cliquez pour nous envoyer un e-mail",
+      "note": "Note : Pour une assistance immédiate, veuillez nous envoyer un e-mail. Nous répondons généralement dans les 24-48 heures ouvrables."
+    },
+    "faq": {
+      "title": "Questions fréquentes",
+      "schedule": {
+        "question": "Comment prendre un rendez-vous ?",
+        "answer": "Envoyez-nous simplement un e-mail à abc@tj.com avec vos dates et horaires préférés, et nous vous répondrons dans les 24-48 heures."
+      },
+      "virtual": {
+        "question": "Proposez-vous des séances virtuelles ?",
+        "answer": "Oui ! Nous proposons à la fois des séances en personne et virtuelles pour répondre à vos besoins et préférences."
+      },
+      "firstSession": {
+        "question": "À quoi s'attendre lors de la première séance ?",
+        "answer": "La première séance est une évaluation où nous discutons de vos préoccupations, de vos objectifs et de vos antécédents pour élaborer un plan de traitement personnalisé."
+      },
+      "confidentiality": {
+        "question": "Mes informations sont-elles confidentielles ?",
+        "answer": "Absolument. Toutes les informations des clients sont strictement confidentielles et protégées par les directives HIPAA."
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Politique de confidentialité",
+      "description": "Votre vie privée est importante pour nous. Cette politique explique comment nous protégeons vos informations."
+    },
+    "sections": {
+      "section1": {
+        "title": "1. Informations que nous collectons",
+        "intro": "Nous collectons les informations que vous nous fournissez directement lorsque vous :",
+        "list": [
+          "Nous contactez par e-mail ou via notre formulaire de contact",
+          "Planifiez un rendez-vous",
+          "Utilisez notre site web"
+        ],
+        "detail": "Ces informations peuvent inclure votre nom, votre adresse e-mail, votre numéro de téléphone et toute autre information que vous choisissez de fournir."
+      },
+      "section2": {
+        "title": "2. Comment nous utilisons vos informations",
+        "intro": "Nous utilisons les informations que nous collectons pour :",
+        "list": [
+          "Répondre à vos demandes et fournir un support client",
+          "Planifier et gérer les rendez-vous",
+          "Communiquer avec vous concernant nos services",
+          "Améliorer notre site web et nos services",
+          "Respecter les obligations légales"
+        ]
+      },
+      "section3": {
+        "title": "3. Partage des informations",
+        "text": "Nous ne vendons, n'échangeons ni ne transférons vos informations personnelles à des tiers extérieurs. Nous pouvons partager des informations avec des prestataires de services qui nous aident à exploiter notre site web et à mener nos activités, à condition que ces prestataires acceptent de garder ces informations confidentielles."
+      },
+      "section4": {
+        "title": "4. Sécurité des données",
+        "text": "Nous mettons en œuvre des mesures de sécurité appropriées pour protéger vos informations personnelles. Toutefois, aucune méthode de transmission sur Internet ou de stockage électronique ne peut garantir une sécurité à 100 %, nous ne pouvons donc pas assurer une sécurité absolue."
+      },
+      "section5": {
+        "title": "5. Vos droits",
+        "intro": "Vous avez le droit de :",
+        "list": [
+          "Accéder aux informations personnelles que nous détenons vous concernant",
+          "Demander la correction d'informations inexactes",
+          "Demander la suppression de vos informations personnelles",
+          "Vous désabonner des communications de marketing"
+        ]
+      },
+      "section6": {
+        "title": "6. Liens vers des tiers",
+        "text": "Notre site web peut contenir des liens vers des sites web de tiers. Nous n'avons aucun contrôle sur le contenu ou les pratiques de ces sites et ne sommes pas responsables de leurs politiques de confidentialité."
+      },
+      "section7": {
+        "title": "7. Modifications de cette politique",
+        "text": "Nous pouvons mettre à jour cette politique de confidentialité de temps à autre. Nous vous informerons de toute modification en publiant la nouvelle politique sur cette page et en mettant à jour la date de « dernière mise à jour »."
+      },
+      "section8": {
+        "title": "8. Contactez-nous",
+        "intro": "Si vous avez des questions concernant cette Politique de confidentialité, veuillez nous contacter :",
+        "list": [
+          "E-mail : abc@tj.com",
+          "Adresse : 123 Rue du Bien-être, Bureau 100, Ville, État 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "Dernière mise à jour : avril 2026"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "description": "Les dernières idées et ressources sur la santé mentale et le bien-être"
+    },
+    "pagination": {
+      "previous": "Précédent",
+      "next": "Suivant",
+      "of": "sur"
+    }
+  },
+  "footer": {
+    "quickLinks": "Liens rapides",
+    "contact": "Contact",
+    "copyright": "© {{year}} TJ Psychologue Consultant. Tous droits réservés.",
+    "email": "E-mail : abc@tj.com",
+    "hours": "Lun - Ven : 9h00 - 18h00",
+    "saturday": "Sam : Sur rendez-vous"
+  },
+  "common": {
+    "readMore": "Lire la suite",
+    "learnMore": "En savoir plus",
+    "viewDetails": "Voir les détails",
+    "close": "Fermer",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "search": "Rechercher",
+    "loading": "Chargement...",
+    "noResults": "Aucun résultat trouvé",
+    "backToTop": "Retour en haut",
+    "share": "Partager",
+    "comments": "Commentaires",
+    "postedOn": "Publié le",
+    "byAuthor": "par",
+    "tags": "Tags",
+    "newsletter": "Newsletter",
+    "subscribe": "S'abonner",
+    "subscribePlaceholder": "Entrez votre e-mail",
+    "subscribeButton": "S'abonner",
+    "404": {
+      "title": "Page non trouvée",
+      "description": "Désolé, la page que vous recherchez n'existe pas.",
+      "home": "Aller à l'accueil"
+    }
+  }
+}

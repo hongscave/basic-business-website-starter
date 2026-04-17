@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "blog": "Blog"
+  },
+  "home": {
+    "hero": {
+      "title": "Your Journey to Mental Wellness Starts Here",
+      "highlight": "Mental Wellness",
+      "description": "Professional psychology consulting to help you navigate life's challenges, find inner peace, and achieve personal growth in a safe, supportive environment.",
+      "getStarted": "Get Started",
+      "viewServices": "View all services"
+    },
+    "services": {
+      "title": "Our Services",
+      "description": "Comprehensive psychological services designed to meet your unique needs",
+      "viewAll": "View all services"
+    },
+    "testimonials": {
+      "title": "What Our Clients Say",
+      "description": "Real stories from real people who found healing with us",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "Ready to Take the First Step?",
+      "description": "Contact us today to schedule a consultation and start your journey to mental wellness.",
+      "button": "Contact Us"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About TJ Psychologist",
+      "description": "Dedicated to helping you achieve mental wellness and personal growth"
+    },
+    "story": {
+      "title": "Our Story",
+      "paragraph1": "Founded with a passion for mental health advocacy, TJ Psychologist Consultant has been serving our community for over 10 years. We believe that everyone deserves access to quality psychological support.",
+      "paragraph2": "Our approach combines evidence-based therapeutic techniques with genuine empathy and understanding. We create a safe, non-judgmental space where you can openly discuss your concerns and work towards meaningful change.",
+      "paragraph3": "Whether you're facing anxiety, depression, relationship challenges, or simply seeking personal growth, we're here to support you every step of the way."
+    },
+    "approach": {
+      "title": "Our Approach",
+      "description": "We believe in a holistic, client-centered approach to mental health",
+      "evidenceBased": {
+        "title": "Evidence-Based",
+        "description": "We use scientifically proven therapeutic methods tailored to your unique needs."
+      },
+      "compassionateCare": {
+        "title": "Compassionate Care",
+        "description": "We provide a warm, supportive environment where you feel heard and understood."
+      },
+      "personalizedTreatment": {
+        "title": "Personalized Treatment",
+        "description": "Every client receives a customized treatment plan based on their specific goals."
+      }
+    },
+    "credentials": {
+      "title": "Credentials",
+      "phd": {
+        "title": "Ph.D. in Clinical Psychology",
+        "subtitle": "University of Professional Studies"
+      },
+      "licensed": {
+        "title": "Licensed Clinical Psychologist",
+        "subtitle": "State Board License #12345"
+      },
+      "cbt": {
+        "title": "Certified Cognitive Behavioral Therapist",
+        "subtitle": "CBT Certification Board"
+      },
+      "experience": {
+        "title": "10+ Years of Experience",
+        "subtitle": "Serving diverse client populations"
+      }
+    },
+    "whyChooseUs": {
+      "title": "Why Choose Us?",
+      "confidential": "Confidential and secure sessions",
+      "flexible": "Flexible appointment scheduling",
+      "virtual": "In-person and virtual sessions",
+      "insurance": "Accept most insurance plans"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Our Services",
+      "description": "Professional psychological services tailored to your unique needs",
+      "whatToExpect": {
+        "title": "What to Expect",
+        "description": "Your first visit will be a comprehensive assessment where we get to know you and understand your needs."
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "Book",
+          "description": "Schedule your appointment online or by phone"
+        },
+        "step2": {
+          "number": "2",
+          "title": "Meet",
+          "description": "Attend your first session in-person or virtually"
+        },
+        "step3": {
+          "number": "3",
+          "title": "Assess",
+          "description": "We understand your goals and create a plan"
+        },
+        "step4": {
+          "number": "4",
+          "title": "Grow",
+          "description": "Begin your journey to mental wellness"
+        }
+      },
+      "cta": {
+        "title": "Ready to Start Your Journey?",
+        "description": "Contact us today to schedule a consultation and take the first step towards better mental health.",
+        "button": "Contact Us"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact Us",
+      "description": "We'd love to hear from you. Reach out to start your journey to mental wellness."
+    },
+    "getInTouch": {
+      "title": "Get in Touch",
+      "description": "Whether you're ready to schedule an appointment or have questions about our services, please don't hesitate to reach out. We're here to help."
+    },
+    "contactInfo": {
+      "email": {
+        "title": "Email",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "Office Hours",
+        "weekdays": "Monday - Friday: 9:00 AM - 6:00 PM",
+        "saturday": "Saturday: By appointment",
+        "sunday": "Sunday: Closed"
+      },
+      "location": {
+        "title": "Location",
+        "address": "123 Wellness Street, Suite 100",
+        "cityState": "City, State 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "Send us a Message",
+      "emailLabel": "Your Email",
+      "emailButton": "Click to Email Us",
+      "note": "Note: For immediate assistance, please send us an email. We typically respond within 24-48 business hours."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "schedule": {
+        "question": "How do I schedule an appointment?",
+        "answer": "Simply send us an email at abc@tj.com with your preferred dates and times, and we'll get back to you within 24-48 hours."
+      },
+      "virtual": {
+        "question": "Do you offer virtual sessions?",
+        "answer": "Yes! We offer both in-person and virtual therapy sessions to accommodate your needs and preferences."
+      },
+      "firstSession": {
+        "question": "What can I expect in the first session?",
+        "answer": "Your first session is an assessment where we discuss your concerns, goals, and background to create a personalized treatment plan."
+      },
+      "confidentiality": {
+        "question": "Is my information kept confidential?",
+        "answer": "Absolutely. All client information is strictly confidential and protected under HIPAA guidelines."
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Privacy Policy",
+      "description": "Your privacy is important to us. This policy explains how we protect your information."
+    },
+    "sections": {
+      "section1": {
+        "title": "1. Information We Collect",
+        "intro": "We collect information you provide directly to us when you:",
+        "list": [
+          "Contact us via email or our contact form",
+          "Schedule an appointment",
+          "Use our website"
+        ],
+        "detail": "This may include your name, email address, phone number, and any other information you choose to provide."
+      },
+      "section2": {
+        "title": "2. How We Use Your Information",
+        "intro": "We use the information we collect to:",
+        "list": [
+          "Respond to your inquiries and provide customer support",
+          "Schedule and manage appointments",
+          "Communicate with you about our services",
+          "Improve our website and services",
+          "Comply with legal obligations"
+        ]
+      },
+      "section3": {
+        "title": "3. Information Sharing",
+        "text": "We do not sell, trade, or otherwise transfer your personal information to outside parties. We may share information with service providers who assist us in operating our website and conducting our business, as long as those parties agree to keep this information confidential."
+      },
+      "section4": {
+        "title": "4. Data Security",
+        "text": "We implement appropriate security measures to protect your personal information. However, no method of transmission over the Internet or electronic storage is 100% secure, so we cannot guarantee absolute security."
+      },
+      "section5": {
+        "title": "5. Your Rights",
+        "intro": "You have the right to:",
+        "list": [
+          "Access the personal information we hold about you",
+          "Request correction of inaccurate information",
+          "Request deletion of your personal information",
+          "Opt-out of marketing communications"
+        ]
+      },
+      "section6": {
+        "title": "6. Third-Party Links",
+        "text": "Our website may contain links to third-party websites. We have no control over the content or practices of these sites and are not responsible for their privacy policies."
+      },
+      "section7": {
+        "title": "7. Changes to This Policy",
+        "text": "We may update this privacy policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the \"last updated\" date."
+      },
+      "section8": {
+        "title": "8. Contact Us",
+        "intro": "If you have any questions about this Privacy Policy, please contact us:",
+        "list": [
+          "Email: abc@tj.com",
+          "Address: 123 Wellness Street, Suite 100, City, State 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "Last updated: April 2026"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "description": "Latest insights and resources on mental health and wellness"
+    },
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next",
+      "of": "of"
+    }
+  },
+  "footer": {
+    "quickLinks": "Quick Links",
+    "contact": "Contact",
+    "copyright": "© {{year}} TJ Psychologist Consultant. All rights reserved.",
+    "email": "Email: abc@tj.com",
+    "hours": "Mon - Fri: 9:00 AM - 6:00 PM",
+    "saturday": "Saturday: By appointment"
+  },
+  "common": {
+    "readMore": "Read More",
+    "learnMore": "Learn More",
+    "viewDetails": "View Details",
+    "close": "Close",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "search": "Search",
+    "loading": "Loading...",
+    "noResults": "No results found",
+    "backToTop": "Back to top",
+    "share": "Share",
+    "comments": "Comments",
+    "postedOn": "Posted on",
+    "byAuthor": "by",
+    "tags": "Tags",
+    "newsletter": "Newsletter",
+    "subscribe": "Subscribe",
+    "subscribePlaceholder": "Enter your email",
+    "subscribeButton": "Subscribe",
+    "404": {
+      "title": "Page Not Found",
+      "description": "Sorry, the page you're looking for doesn't exist.",
+      "home": "Go to Home"
+    }
+  }
+}

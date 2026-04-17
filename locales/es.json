@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "about": "Sobre Nosotros",
+    "services": "Servicios",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "blog": "Blog"
+  },
+  "home": {
+    "hero": {
+      "title": "Su Viaje hacia el Bienestar Mental Comienza Aquí",
+      "highlight": "Bienestar Mental",
+      "description": "Servicios de consulta psicológica profesional para ayudarle a navegar los desafíos de la vida, encontrar la paz interior y lograr el crecimiento personal en un entorno seguro y de apoyo.",
+      "getStarted": "Comenzar",
+      "viewServices": "Ver todos los servicios"
+    },
+    "services": {
+      "title": "Nuestros Servicios",
+      "description": "Servicios psicológicos integrales diseñados para satisfacer sus necesidades únicas",
+      "viewAll": "Ver todos los servicios"
+    },
+    "testimonials": {
+      "title": "Lo que dicen nuestros clientes",
+      "description": "Historias reales de personas reales que encontraron sanación con nosotros",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "¿Listo para dar el primer paso?",
+      "description": "Contáctenos hoy para programar una consulta y comenzar su viaje hacia el bienestar mental.",
+      "button": "Contáctenos"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Sobre TJ Psicólogo",
+      "description": "Dedicados a ayudarle a lograr el bienestar mental y el crecimiento personal"
+    },
+    "story": {
+      "title": "Nuestra Historia",
+      "paragraph1": "Fundada con la pasión por la defensa de la salud mental, TJ Psicólogo Consultante ha estado sirviendo a nuestra comunidad durante más de 10 años. Creemos que todos merecen acceso a una atención psicológica de calidad.",
+      "paragraph2": "Nuestro enfoque combina técnicas terapéuticas basadas en la evidencia con una empatía y comprensión genuinas. Creamos un espacio seguro y libre de juicios donde puede discutir abiertamente sus preocupaciones y trabajar hacia un cambio significativo.",
+      "paragraph3": "Ya sea que enfrente ansiedad, depresión, desafíos en las relaciones o simplemente busque el crecimiento personal, estamos aquí para apoyarlo en cada paso del camino."
+    },
+    "approach": {
+      "title": "Nuestro Enfoque",
+      "description": "Creemos en un enfoque holístico y centrado en el cliente para la salud mental",
+      "evidenceBased": {
+        "title": "Basado en la Evidencia",
+        "description": "Utilizamos métodos terapéuticos científicamente probados adaptados a sus necesidades únicas."
+      },
+      "compassionateCare": {
+        "title": "Cuidado Compasivo",
+        "description": "Brindamos un entorno cálido y de apoyo donde se siente escuchado y comprendido."
+      },
+      "personalizedTreatment": {
+        "title": "Tratamiento Personalizado",
+        "description": "Cada cliente recibe un plan de tratamiento personalizado basado en sus objetivos específicos."
+      }
+    },
+    "credentials": {
+      "title": "Credenciales",
+      "phd": {
+        "title": "Doctor en Psicología Clínica",
+        "subtitle": "Universidad de Estudios Profesionales"
+      },
+      "licensed": {
+        "title": "Psicólogo Clínico Licenciado",
+        "subtitle": "Licencia del Consejo Estatal #12345"
+      },
+      "cbt": {
+        "title": "Terapeuta Cognitivo-Conductual Certificado",
+        "subtitle": "Junta de Certificación CBT"
+      },
+      "experience": {
+        "title": "Más de 10 años de experiencia",
+        "subtitle": "Sirviendo a poblaciones diversas de clientes"
+      }
+    },
+    "whyChooseUs": {
+      "title": "¿Por qué elegirnos?",
+      "confidential": "Sesiones confidenciales y seguras",
+      "flexible": "Programación de citas flexible",
+      "virtual": "Sesiones presenciales y virtuales",
+      "insurance": "Aceptamos la mayoría de los seguros"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Nuestros Servicios",
+      "description": "Servicios psicológicos profesionales adaptados a sus necesidades únicas",
+      "whatToExpect": {
+        "title": "Qué esperar",
+        "description": "Su primera visita será una evaluación integral donde le conoceremos y entenderemos sus necesidades."
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "Reservar",
+          "description": "Programe su cita en línea o por teléfono"
+        },
+        "step2": {
+          "number": "2",
+          "title": "Encontrarse",
+          "description": "Asista a su primera sesión en persona o virtualmente"
+        },
+        "step3": {
+          "number": "3",
+          "title": "Evaluar",
+          "description": "Comprendemos sus metas y creamos un plan"
+        },
+        "step4": {
+          "number": "4",
+          "title": "Crecer",
+          "description": "Comience su viaje hacia el bienestar mental"
+        }
+      },
+      "cta": {
+        "title": "¿Listo para comenzar su viaje?",
+        "description": "Contáctenos hoy para programar una consulta y dar el primer paso hacia una mejor salud mental.",
+        "button": "Contáctenos"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Contáctenos",
+      "description": "Nos encantaría saber de usted. Contáctenos para comenzar su viaje hacia el bienestar mental."
+    },
+    "getInTouch": {
+      "title": "Póngase en contacto",
+      "description": "Ya sea que esté listo para programar una cita o tenga preguntas sobre nuestros servicios, no dude en contactarnos. Estamos aquí para ayudarle."
+    },
+    "contactInfo": {
+      "email": {
+        "title": "Correo electrónico",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "Horario de oficina",
+        "weekdays": "Lunes - Viernes: 9:00 AM - 6:00 PM",
+        "saturday": "Sábado: Con cita previa",
+        "sunday": "Domingo: Cerrado"
+      },
+      "location": {
+        "title": "Ubicación",
+        "address": "Calle Wellness 123, Suite 100",
+        "cityState": "Ciudad, Estado 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "Envíenos un mensaje",
+      "emailLabel": "Su correo electrónico",
+      "emailButton": "Haga clic para enviarnos un correo",
+      "note": "Nota: Para asistencia inmediata, envíenos un correo electrónico. Normalmente respondemos dentro de 24-48 horas hábiles."
+    },
+    "faq": {
+      "title": "Preguntas frecuentes",
+      "schedule": {
+        "question": "¿Cómo programo una cita?",
+        "answer": "Simplemente envíenos un correo electrónico a abc@tj.com con sus fechas y horarios preferidos, y le responderemos en un plazo de 24 a 48 horas."
+      },
+      "virtual": {
+        "question": "¿Ofrecen sesiones virtuales?",
+        "answer": "¡Sí! Ofrecemos sesiones tanto presenciales como virtuales para adaptarse a sus necesidades y preferencias."
+      },
+      "firstSession": {
+        "question": "¿Qué puedo esperar en la primera sesión?",
+        "answer": "La primera sesión es una evaluación en la que hablamos de sus preocupaciones, metas y antecedentes para crear un plan de tratamiento personalizado."
+      },
+      "confidentiality": {
+        "question": "¿Es confidencial mi información?",
+        "answer": "Absolutamente. Toda la información del cliente es estrictamente confidencial y está protegida por las directrices de HIPAA."
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Política de Privacidad",
+      "description": "Su privacidad es importante para nosotros. Esta política explica cómo protegemos su información."
+    },
+    "sections": {
+      "section1": {
+        "title": "1. Información que recopilamos",
+        "intro": "Recopilamos la información que nos proporciona directamente cuando:",
+        "list": [
+          "Nos contacta por correo electrónico o nuestro formulario de contacto",
+          "Programa una cita",
+          "Utiliza nuestro sitio web"
+        ],
+        "detail": "Esto puede incluir su nombre, dirección de correo electrónico, número de teléfono y cualquier otra información que elija proporcionar."
+      },
+      "section2": {
+        "title": "2. Cómo utilizamos su información",
+        "intro": "Utilizamos la información que recopilamos para:",
+        "list": [
+          "Responder a sus consultas y proporcionar atención al cliente",
+          "Programar y gestionar citas",
+          "Comunicarnos con usted sobre nuestros servicios",
+          "Mejorar nuestro sitio web y servicios",
+          "Cumplir con las obligaciones legales"
+        ]
+      },
+      "section3": {
+        "title": "3. Intercambio de información",
+        "text": "No vendemos, intercambiamos ni transferimos su información personal a terceros. Podemos compartir información con proveedores de servicios que nos ayuden a operar nuestro sitio web y realizar nuestro negocio, siempre que dichos proveedores acepten mantener esta información confidencial."
+      },
+      "section4": {
+        "title": "4. Seguridad de los datos",
+        "text": "Implementamos medidas de seguridad adecuadas para proteger su información personal. Sin embargo, ningún método de transmisión por Internet o almacenamiento electrónico es 100% seguro, por lo que no podemos garantizar una seguridad absoluta."
+      },
+      "section5": {
+        "title": "5. Sus derechos",
+        "intro": "Usted tiene derecho a:",
+        "list": [
+          "Acceder a la información personal que mantenemos sobre usted",
+          "Solicitar la corrección de información inexacta",
+          "Solicitar la eliminación de su información personal",
+          "Optar por no recibir comunicaciones de marketing"
+        ]
+      },
+      "section6": {
+        "title": "6. Enlaces de terceros",
+        "text": "Nuestro sitio web puede contener enlaces a sitios web de terceros. No tenemos control sobre el contenido o las prácticas de estos sitios y no somos responsables de sus políticas de privacidad."
+      },
+      "section7": {
+        "title": "7. Cambios en esta política",
+        "text": "Podemos actualizar esta política de privacidad de vez en cuando. Le notificaremos cualquier cambio publicando la nueva política en esta página y actualizando la fecha de \"última actualización\"."
+      },
+      "section8": {
+        "title": "8. Contáctenos",
+        "intro": "Si tiene alguna pregunta sobre esta Política de Privacidad, contáctenos:",
+        "list": [
+          "Correo electrónico: abc@tj.com",
+          "Dirección: Calle Wellness 123, Suite 100, Ciudad, Estado 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "Última actualización: Abril 2026"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "description": "Últimas ideas y recursos sobre salud mental y bienestar"
+    },
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "of": "de"
+    }
+  },
+  "footer": {
+    "quickLinks": "Enlaces rápidos",
+    "contact": "Contacto",
+    "copyright": "© {{year}} TJ Psicólogo Consultante. Todos los derechos reservados.",
+    "email": "Correo: abc@tj.com",
+    "hours": "Lun - Vie: 9:00 AM - 6:00 PM",
+    "saturday": "Sábado: Con cita previa"
+  },
+  "common": {
+    "readMore": "Leer más",
+    "learnMore": "Saber más",
+    "viewDetails": "Ver detalles",
+    "close": "Cerrar",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "noResults": "No se encontraron resultados",
+    "backToTop": "Volver arriba",
+    "share": "Compartir",
+    "comments": "Comentarios",
+    "postedOn": "Publicado el",
+    "byAuthor": "por",
+    "tags": "Etiquetas",
+    "newsletter": "Boletín",
+    "subscribe": "Suscribirse",
+    "subscribePlaceholder": "Ingrese su correo",
+    "subscribeButton": "Suscribirse",
+    "404": {
+      "title": "Página no encontrada",
+      "description": "Lo sentimos, la página que busca no existe.",
+      "home": "Ir al Inicio"
+    }
+  }
+}

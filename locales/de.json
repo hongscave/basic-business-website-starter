@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "Inicio",
+    "about": "Über uns",
+    "services": "Dienstleistungen",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "blog": "Blog"
+  },
+  "home": {
+    "hero": {
+      "title": "Ihr Weg zum mentalen Wohlbefinden beginnt hier",
+      "highlight": "Mentales Wohlbefinden",
+      "description": "Professionelle psychologische Beratung, die Ihnen hilft, die Herausforderungen des Lebens zu meistern, inneren Frieden zu finden und in einem sicheren, unterstützenden Umfeld persönliches Wachstum zu erreichen.",
+      "getStarted": "Jetzt starten",
+      "viewServices": "Alle Dienstleistungen ansehen"
+    },
+    "services": {
+      "title": "Unsere Dienstleistungen",
+      "description": "Umfassende psychologische Dienste, die auf Ihre individuellen Bedürfnisse zugeschnitten sind",
+      "viewAll": "Alle Dienstleistungen ansehen"
+    },
+    "testimonials": {
+      "title": "Was unsere Klienten sagen",
+      "description": "Echte Geschichten von echten Menschen, die bei uns Heilung gefunden haben",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "Sind Sie bereit für den ersten Schritt?",
+      "description": "Kontaktieren Sie uns noch heute, um eine Beratung zu vereinbaren und Ihren Weg zum mentalen Wohlbefinden zu beginnen.",
+      "button": "Kontaktieren Sie uns"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Über TJ Psychologe",
+      "description": "Wir widmen uns der Unterstützung Ihres mentalen Wohlbefindens und persönlichen Wachstums"
+    },
+    "story": {
+      "title": "Unsere Geschichte",
+      "paragraph1": "Gegründet aus der Leidenschaft für die Förderung der psychischen Gesundheit, betreut TJ Psychologe die Gemeinschaft seit über 10 Jahren. Wir glauben, dass jeder Zugang zu hochwertiger psychologischer Unterstützung verdient.",
+      "paragraph2": "Unser Ansatz kombiniert evidenzbasierte therapeutische Techniken mit echter Empathie und Verständnis. Wir schaffen einen sicheren, vorurteilsfreien Raum, in dem Sie Ihre Anliegen offen besprechen und an bedeutsamen Veränderungen arbeiten können.",
+      "paragraph3": "Ob Sie mit Angstzuständen, Depressionen, Beziehungsproblemen oder einfach dem Wunsch nach persönlichem Wachstum zu kämpfen haben – wir sind da, um Sie bei jedem Schritt zu unterstützen."
+    },
+    "approach": {
+      "title": "Unser Ansatz",
+      "description": "Wir glauben an einen ganzheitlichen, klientenzentrierten Ansatz für die psychische Gesundheit",
+      "evidenceBased": {
+        "title": "Evidenzbasiert",
+        "description": "Wir verwenden wissenschaftlich fundierte therapeutische Methoden, die auf Ihre individuellen Bedürfnisse zugeschnitten sind."
+      },
+      "compassionateCare": {
+        "title": "Mitfühlende Fürsorge",
+        "description": "Wir bieten ein warmes, unterstützendes Umfeld, in dem Sie sich gehört und verstanden fühlen."
+      },
+      "personalizedTreatment": {
+        "title": "Personalisierte Behandlung",
+        "description": "Jeder Klient erhält einen maßgeschneiderten Behandlungsplan, der auf seine spezifischen Ziele abgestimmt ist."
+      }
+    },
+    "credentials": {
+      "title": "Qualifikationen",
+      "phd": {
+        "title": "Dr. phil. in Klinischer Psychologie",
+        "subtitle": "Universität der professionellen Studien"
+      },
+      "licensed": {
+        "title": "Approbierter klinischer Psychologe",
+        "subtitle": "Zulassung der Landesbehörde #12345"
+      },
+      "cbt": {
+        "title": "Zertifizierter kognitiv-verhaltenstherapeut",
+        "subtitle": "CBT-Zertifizierungsstelle"
+      },
+      "experience": {
+        "title": "Über 10 Jahre Erfahrung",
+        "subtitle": "Betreuung vielfältiger Klientengruppen"
+      }
+    },
+    "whyChooseUs": {
+      "title": "Warum wir?",
+      "confidential": "Vertrauliche und sichere Sitzungen",
+      "flexible": "Flexible Terminplanung",
+      "virtual": "Persönliche und virtuelle Sitzungen",
+      "insurance": "Akzeptiert die meisten Versicherungen"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "Unsere Dienstleistungen",
+      "description": "Professionelle psychologische Dienste, die auf Ihre individuellen Bedürfnisse zugeschnitten sind",
+      "whatToExpect": {
+        "title": "Was Sie erwartet",
+        "description": "Bei Ihrem ersten Besuch führen wir ein umfassendes Assessment durch, um Sie und Ihre Bedürfnisse besser kennenzulernen."
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "Buchen",
+          "description": "Vereinbaren Sie Ihren Termin online oder telefonisch"
+        },
+        "step2": {
+          "number": "2",
+          "title": "Treffen",
+          "description": "Nehmen Sie an Ihrer ersten Sitzung persönlich oder virtuell teil"
+        },
+        "step3": {
+          "number": "3",
+          "title": "Bewertung",
+          "description": "Wir verstehen Ihre Ziele und erstellen einen Plan"
+        },
+        "step4": {
+          "number": "4",
+          "title": "Wachstum",
+          "description": "Beginnen Sie Ihre Reise zum mentalen Wohlbefinden"
+        }
+      },
+      "cta": {
+        "title": "Bereit, den ersten Schritt zu machen?",
+        "description": "Kontaktieren Sie uns noch heute, um eine Beratung zu vereinbaren und den ersten Schritt zu einer besseren psychischen Gesundheit zu machen.",
+        "button": "Kontaktieren Sie uns"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "Kontaktieren Sie uns",
+      "description": "Wir würden uns freuen, von Ihnen zu hören. Kontaktieren Sie uns, um Ihre Reise zum mentalen Wohlbefinden zu beginnen."
+    },
+    "getInTouch": {
+      "title": "Nehmen Sie Kontakt auf",
+      "description": "Egal, ob Sie bereit sind, einen Termin zu vereinbaren, oder Fragen zu unseren Dienstleistungen haben – zögern Sie nicht, uns zu kontaktieren. Wir sind für Sie da."
+    },
+    "contactInfo": {
+      "email": {
+        "title": "E-Mail",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "Öffnungszeiten",
+        "weekdays": "Mo - Fr: 9:00 - 18:00 Uhr",
+        "saturday": "Sa: Nach Vereinbarung",
+        "sunday": "So: Geschlossen"
+      },
+      "location": {
+        "title": "Standort",
+        "address": "Wellnessstraße 123, Suite 100",
+        "cityState": "Stadt, Bundesland 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "Schreiben Sie uns eine Nachricht",
+      "emailLabel": "Ihre E-Mail",
+      "emailButton": "E-Mail senden",
+      "note": "Hinweis: Für dringende Anliegen senden Sie uns bitte eine E-Mail. Wir antworten in der Regel innerhalb von 24-48 Geschäftsstunden."
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "schedule": {
+        "question": "Wie vereinbare ich einen Termin?",
+        "answer": "Senden Sie uns einfach eine E-Mail an abc@tj.com mit Ihren bevorzugten Terminen, und wir melden uns innerhalb von 24-48 Stunden bei Ihnen."
+      },
+      "virtual": {
+        "question": "Bieten Sie Online-Sitzungen an?",
+        "answer": "Ja! Wir bieten sowohl persönliche als auch virtuelle Sitzungen an, um Ihren Bedürfnissen und Vorlieben gerecht zu werden."
+      },
+      "firstSession": {
+        "question": "Was erwartet mich in der ersten Sitzung?",
+        "answer": "Die erste Sitzung ist ein Assessment, bei dem wir Ihre Anliegen, Ziele und Ihren Hintergrund besprechen, um einen individuellen Behandlungsplan zu erstellen."
+      },
+      "confidentiality": {
+        "question": "Sind meine Informationen vertraulich?",
+        "answer": "Absolut. Alle Klienteninformationen sind streng vertraulich und unterliegen den HIPAA-Richtlinien."
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "Datenschutzrichtlinie",
+      "description": "Ihre Privatsphäre ist uns wichtig. Diese Richtlinie erklärt, wie wir Ihre Informationen schützen."
+    },
+    "sections": {
+      "section1": {
+        "title": "1. Welche Informationen wir sammeln",
+        "intro": "Wir sammeln die Informationen, die Sie uns direkt zur Verfügung stellen, wenn Sie:",
+        "list": [
+          "Uns per E-Mail oder über unser Kontaktformular kontaktieren",
+          "Einen Termin vereinbaren",
+          "Unsere Website nutzen"
+        ],
+        "detail": "Dies kann Ihren Namen, Ihre E-Mail-Adresse, Ihre Telefonnummer und alle anderen Informationen umfassen, die Sie uns mitteilen möchten."
+      },
+      "section2": {
+        "title": "2. Wie wir Ihre Informationen verwenden",
+        "intro": "Wir verwenden die gesammelten Informationen, um:",
+        "list": [
+          "Auf Ihre Anfragen zu antworten und Kundensupport zu leisten",
+          "Termine zu planen und zu verwalten",
+          "Mit Ihnen über unsere Dienstleistungen zu kommunizieren",
+          "Unsere Website und unsere Dienste zu verbessern",
+          "Gesetzliche Verpflichtungen zu erfüllen"
+        ]
+      },
+      "section3": {
+        "title": "3. Weitergabe von Informationen",
+        "text": "Wir verkaufen, tauschen oder übertragen Ihre personenbezogenen Daten nicht an externe Dritte. Wir können Informationen an Dienstleister weitergeben, die uns beim Betrieb unserer Website und unserer Geschäfte unterstützen, sofern diese Anbieter zur Vertraulichkeit verpflichtet sind."
+      },
+      "section4": {
+        "title": "4. Datensicherheit",
+        "text": "Wir setzen angemessene Sicherheitsmaßnahmen ein, um Ihre persönlichen Daten zu schützen. Keine Methode der Übertragung über das Internet oder der elektronischen Speicherung ist jedoch zu 100 % sicher, daher können wir keine absolute Sicherheit garantieren."
+      },
+      "section5": {
+        "title": "5. Ihre Rechte",
+        "intro": "Sie haben das Recht auf:",
+        "list": [
+          "Zugang zu den über Sie gespeicherten personenbezogenen Daten",
+          "Berichtigung unrichtiger Informationen",
+          "Löschung Ihrer personenbezogenen Daten",
+          "Abmeldung von Marketing-Kommunikation"
+        ]
+      },
+      "section6": {
+        "title": "6. Links zu Drittanbietern",
+        "text": "Unsere Website kann Links zu Websites von Drittanbietern enthalten. Wir haben keine Kontrolle über den Inhalt oder die Praktiken dieser Websites und sind nicht für deren Datenschutzrichtlinien verantwortlich."
+      },
+      "section7": {
+        "title": "7. Änderungen dieser Richtlinie",
+        "text": "Wir können diese Datenschutzrichtlinie von Zeit zu Zeit aktualisieren. Wir werden Sie über Änderungen informieren, indem wir die neue Richtlinie auf dieser Seite veröffentlichen und das Datum der „letzten Aktualisierung“ anpassen."
+      },
+      "section8": {
+        "title": "8. Kontakt",
+        "intro": "Wenn Sie Fragen zu dieser Datenschutzrichtlinie haben, kontaktieren Sie uns bitte:",
+        "list": [
+          "E-Mail: abc@tj.com",
+          "Adresse: Wellnessstraße 123, Suite 100, Stadt, Bundesland 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "Zuletzt aktualisiert: April 2026"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Blog",
+      "description": "Neueste Einblicke und Ressourcen zu psychischer Gesundheit und Wohlbefinden"
+    },
+    "pagination": {
+      "previous": "Zurück",
+      "next": "Weiter",
+      "of": "von"
+    }
+  },
+  "footer": {
+    "quickLinks": "Schnelllinks",
+    "contact": "Kontakt",
+    "copyright": "© {{year}} TJ Psychologe Consultant. Alle Rechte vorbehalten.",
+    "email": "E-Mail: abc@tj.com",
+    "hours": "Mo - Fr: 9:00 - 18:00 Uhr",
+    "saturday": "Sa: Nach Vereinbarung"
+  },
+  "common": {
+    "readMore": "Mehr lesen",
+    "learnMore": "Mehr erfahren",
+    "viewDetails": "Details anzeigen",
+    "close": "Schließen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "search": "Suche",
+    "loading": "Lädt...",
+    "noResults": "Keine Ergebnisse gefunden",
+    "backToTop": "Nach oben",
+    "share": "Teilen",
+    "comments": "Kommentare",
+    "postedOn": "Veröffentlicht am",
+    "byAuthor": "von",
+    "tags": "Tags",
+    "newsletter": "Newsletter",
+    "subscribe": "Abonnieren",
+    "subscribePlaceholder": "E-Mail eingeben",
+    "subscribeButton": "Abonnieren",
+    "404": {
+      "title": "Seite nicht gefunden",
+      "description": "Entschuldigung, die gesuchte Seite existiert nicht.",
+      "home": "Zur Startseite"
+    }
+  }
+}

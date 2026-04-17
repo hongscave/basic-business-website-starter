@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "ホーム",
+    "about": "私たちについて",
+    "services": "サービス",
+    "contact": "お問い合わせ",
+    "privacy": "プライバシーポリシー",
+    "blog": "ブログ"
+  },
+  "home": {
+    "hero": {
+      "title": "心の健康への旅がここから始まります",
+      "highlight": "メンタルウェルネス",
+      "description": "人生の困難を乗り越え、心の平穏を見つけ、安全でサポートのある環境で個人的な成長を実現するための専門的な心理カウンセリングを提供します。",
+      "getStarted": "今すぐ始める",
+      "viewServices": "すべてのサービスを見る"
+    },
+    "services": {
+      "title": "私たちのサービス",
+      "description": "お客様一人ひとりのニーズに合わせた包括的な心理サービス",
+      "viewAll": "すべてのサービスを見る"
+    },
+    "testimonials": {
+      "title": "お客様の声",
+      "description": "私たちと共に癒やしを見つけた方々のリアルな声",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "最初の一歩を踏み出しませんか？",
+      "description": "今すぐお問い合わせいただき、メンタルウェルネスへの旅を始めましょう。",
+      "button": "お問い合わせ"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "TJ 心理カウンセリングについて",
+      "description": "メンタルウェルネスと個人の成長を支援することに専念しています"
+    },
+    "story": {
+      "title": "私たちのストーリー",
+      "paragraph1": "TJ 心理カウンセリングは、メンタルヘルスへの情熱から始まり、10年以上にわたって地域社会に貢献してきました。私たちは、誰もが質の高い心理的サポートを受ける権利があると考えています。",
+      "paragraph2": "私たちの手法は、根拠に基づいた治療技術と、真の共感と理解を組み合わせています。お客様が悩みをオープンに話し、有意義な変化を目指せる、安全で偏見のない空間を提供します。",
+      "paragraph3": "不安、うつ、人間関係の悩み、あるいは単に自己成長を求めている場合でも、私たちは一歩ずつあなたをサポートします。"
+    },
+    "approach": {
+      "title": "私たちの方法",
+      "description": "私たちは、メンタルヘルスに対するホリスティックでクライアント中心のアプローチを信じています",
+      "evidenceBased": {
+        "title": "エビデンスに基づく",
+        "description": "お客様一人ひとりのニーズに合わせた、科学的に証明された治療法を使用します。"
+      },
+      "compassionateCare": {
+        "title": "思いやりのあるケア",
+        "description": "お客様が尊重され、理解されていると感じられる、温かくサポートのある環境を提供します。"
+      },
+      "personalizedTreatment": {
+        "title": "パーソナライズされた治療",
+        "description": "すべてのお客様に対して、具体的な目標に基づいたカスタマイズされた治療計画を提供します。"
+      }
+    },
+    "credentials": {
+      "title": "資格・実績",
+      "phd": {
+        "title": "臨床心理学博士",
+        "subtitle": "専門研究大学"
+      },
+      "licensed": {
+        "title": "公認臨床心理士",
+        "subtitle": "州委員会免許 #12345"
+      },
+      "cbt": {
+        "title": "認定認知行動療法士",
+        "subtitle": "CBT 認定委員会"
+      },
+      "experience": {
+        "title": "10年以上の経験",
+        "subtitle": "多様なクライアント層への支援"
+      }
+    },
+    "whyChooseUs": {
+      "title": "なぜ私たちを選ぶのか？",
+      "confidential": "機密性が高く安全なセッション",
+      "flexible": "柔軟な予約スケジュール",
+      "virtual": "対面およびオンラインセッション",
+      "insurance": "ほとんどの保険に対応"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "私たちのサービス",
+      "description": "お客様一人ひとりのニーズに合わせた専門的な心理サービス",
+      "whatToExpect": {
+        "title": "期待できること",
+        "description": "最初の訪問では、お客様をより深く理解するための包括的なアセスメントを行います。"
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "予約",
+          "description": "オンラインまたは電話で予約を行います"
+        },
+        "step2": {
+          "number": "2",
+          "title": "面談",
+          "description": "対面またはオンラインで初回セッションに参加します"
+        },
+        "step3": {
+          "number": "3",
+          "title": "評価",
+          "description": "目標を把握し、計画を策定します"
+        },
+        "step4": {
+          "number": "4",
+          "title": "成長",
+          "description": "メンタルウェルネスへの旅を始めます"
+        }
+      },
+      "cta": {
+        "title": "旅を始める準備はできましたか？",
+        "description": "今すぐお問い合わせいただき、より良いメンタルヘルスのための第一歩を踏み出しましょう。",
+        "button": "お問い合わせ"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "お問い合わせ",
+      "description": "お気軽にお問い合わせください。メンタルウェルネスへの旅を始めましょう。"
+    },
+    "getInTouch": {
+      "title": "ご連絡はこちら",
+      "description": "予約のご相談やサービスに関するご質問など、何でもお気軽にお問い合わせください。お手伝いさせていただきます。"
+    },
+    "contactInfo": {
+      "email": {
+        "title": "メール",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "営業時間",
+        "weekdays": "月曜 - 金曜: 9:00 AM - 6:00 PM",
+        "saturday": "土曜: 要予約",
+        "sunday": "日曜: 定休日"
+      },
+      "location": {
+        "title": "所在地",
+        "address": "ウェルネス通り 123番地, 100号室",
+        "cityState": "City, State 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "メッセージを送る",
+      "emailLabel": "メールアドレス",
+      "emailButton": "メールを送信する",
+      "note": "注：緊急の場合は、直接メールをお送りください。通常24〜48時間以内に返信いたします。"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "schedule": {
+        "question": "予約はどうすればよいですか？",
+        "answer": "abc@tj.com までご希望の日時をメールでお送りください。24〜48時間以内に返信いたします。"
+      },
+      "virtual": {
+        "question": "オンラインセッションはありますか？",
+        "answer": "はい！対面セッションとオンラインセッションの両方をご用意しております。"
+      },
+      "firstSession": {
+        "question": "初回セッションでは何をしますか？",
+        "answer": "初回セッションはアセスメントです。お悩みを伺い、個別の治療計画を立てます。"
+      },
+      "confidentiality": {
+        "question": "情報は守られますか？",
+        "answer": "もちろんです。すべての情報は厳重に管理され、HIPAAガイドラインに従って保護されます。"
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "プライバシーポリシー",
+      "description": "お客様のプライバシーは重要です。本ポリシーでは、情報の取り扱いについて説明します。"
+    },
+    "sections": {
+      "section1": {
+        "title": "1. 収集する情報",
+        "intro": "お客様から直接提供される以下の情報を収集します：",
+        "list": [
+          "メールまたはお問い合わせフォームによるご連絡",
+          "予約の申し込み",
+          "当ウェブサイトの利用"
+        ],
+        "detail": "これには、お名前、メールアドレス、電話番号、およびお客様が提供を選択されたその他の情報が含まれる場合があります。"
+      },
+      "section2": {
+        "title": "2. 情報の利用目的",
+        "intro": "収集した情報は以下の目的で使用されます：",
+        "list": [
+          "お問い合わせへの回答およびカスタマーサポート",
+          "予約の管理",
+          "サービスに関するご連絡",
+          "ウェブサイトおよびサービスの改善",
+          "法的義務の遵守"
+        ]
+      },
+      "section3": {
+        "title": "3. 情報の共有",
+        "text": "お客様の個人情報を外部の第三者に販売、取引、または譲渡することはありません。私たちは、運営を支援するサービスプロバイダーと共有する場合がありますが、その場合も機密保持が義務付けられます。"
+      },
+      "section4": {
+        "title": "4. データセキュリティ",
+        "text": "お客様の個人情報を保護するために適切なセキュリティ対策を講じています。ただし、インターネット経由の通信において100%の安全を保証することはできません。"
+      },
+      "section5": {
+        "title": "5. お客様の権利",
+        "intro": "お客様には以下の権利があります：",
+        "list": [
+          "保有されている個人情報へのアクセス",
+          "不正確な情報の訂正依頼",
+          "個人情報の削除依頼",
+          "マーケティング通信の停止"
+        ]
+      },
+      "section6": {
+        "title": "6. 第三者リンク",
+        "text": "当サイトには第三者のサイトへのリンクが含まれる場合があります。それらのサイトのコンテンツや慣行について、当社は責任を負いません。"
+      },
+      "section7": {
+        "title": "7. 本ポリシーの変更",
+        "text": "本ポリシーは随時更新されることがあります。更新内容は本ページに掲載し、「最終更新日」を更新することで通知いたします。"
+      },
+      "section8": {
+        "title": "8. お問い合わせ",
+        "intro": "プライバシーポリシーに関するご質問は、こちらまで：",
+        "list": [
+          "メール: abc@tj.com",
+          "住所: ウェルネス通り 123番地, 100号室, City, State 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "最終更新日: 2026年4月"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "ブログ",
+      "description": "メンタルヘルスとウェルネスに関する最新の知見とリソース"
+    },
+    "pagination": {
+      "previous": "前へ",
+      "next": "次へ",
+      "of": "中"
+    }
+  },
+  "footer": {
+    "quickLinks": "クイックリンク",
+    "contact": "お問い合わせ",
+    "copyright": "© {{year}} TJ 心理カウンセリング. All rights reserved.",
+    "email": "メール: abc@tj.com",
+    "hours": "月曜 - 金曜: 9:00 AM - 6:00 PM",
+    "saturday": "土曜: 要予約"
+  },
+  "common": {
+    "readMore": "続きを読む",
+    "learnMore": "詳細を見る",
+    "viewDetails": "詳細を表示",
+    "close": "閉じる",
+    "openMenu": "メニューを開く",
+    "closeMenu": "メニューを閉じる",
+    "search": "検索",
+    "loading": "読み込み中...",
+    "noResults": "結果が見つかりません",
+    "backToTop": "トップへ戻る",
+    "share": "シェア",
+    "comments": "コメント",
+    "postedOn": "投稿日",
+    "byAuthor": "著者",
+    "tags": "タグ",
+    "newsletter": "ニュースレター",
+    "subscribe": "購読する",
+    "subscribePlaceholder": "メールアドレスを入力",
+    "subscribeButton": "購読",
+    "404": {
+      "title": "ページが見つかりません",
+      "description": "申し訳ありません。お探しのページは見つかりませんでした。",
+      "home": "ホームへ戻る"
+    }
+  }
+}

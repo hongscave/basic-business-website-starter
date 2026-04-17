@@ -1,0 +1,299 @@
+{
+  "navigation": {
+    "home": "首页",
+    "about": "關於我們",
+    "services": "服務項目",
+    "contact": "聯繫我們",
+    "privacy": "隱私政策",
+    "blog": "博客"
+  },
+  "home": {
+    "hero": {
+      "title": "開啟您的心理健康之旅",
+      "highlight": "心理健康",
+      "description": "專業的心理諮詢服務，幫助您應對生活挑戰，尋找内心平静，並在安全、支持性的環境中實現個人成長。",
+      "getStarted": "立即開始",
+      "viewServices": "查看所有服務"
+    },
+    "services": {
+      "title": "我們的服務",
+      "description": "旨在滿足您獨特需求的全面心理服務",
+      "viewAll": "查看所有服務"
+    },
+    "testimonials": {
+      "title": "客戶評價",
+      "description": "來自真實客戶的真實心聲",
+      "sarah": {
+        "text": "Working with TJ has been life-changing. I finally feel understood and equipped to handle my anxiety.",
+        "name": "Sarah M."
+      },
+      "john": {
+        "text": "The compassionate approach helped me work through years of emotional challenges. Highly recommended.",
+        "name": "John D."
+      },
+      "emily": {
+        "text": "Found the guidance I needed to rebuild my confidence and find balance in my life.",
+        "name": "Emily R."
+      }
+    },
+    "cta": {
+      "title": "準備好邁出第一步了嗎？",
+      "description": "立即聯繫我們預約諮詢，開啟您的心理健康之旅。",
+      "button": "聯繫我們"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "關於 TJ 心理諮詢",
+      "description": "致力於幫助您實現心理健康和個人成長"
+    },
+    "story": {
+      "title": "我們的故事",
+      "paragraph1": "TJ 心理諮詢始於對心理健康倡導的热情，已為社區服務超過 10 年。我們相信每個人都應該獲得優質的心理支持。",
+      "paragraph2": "我們的方法結合了循證治療技術與真誠的同理心和理解。我們創造一個安全、無偏見的空間，讓您可以公開討論您的疑慮並尋求積極的變化。",
+      "paragraph3": "無論您是面臨焦慮、抑鬱、情感關係挑戰，還是僅僅尋求個人成長，我們都會一路支持您。"
+    },
+    "approach": {
+      "title": "我們的方法",
+      "description": "我們相信以人為本的整體心理健康方法",
+      "evidenceBased": {
+        "title": "循證治療",
+        "description": "我們使用經過科學驗證的治療方法，量身定制以滿足您的獨特需求。"
+      },
+      "compassionateCare": {
+        "title": "同理關懷",
+        "description": "我們提供温馨、支持性的環境，讓您感到被傾聽和被理解。"
+      },
+      "personalizedTreatment": {
+        "title": "個性化治療",
+        "description": "每位客戶都會根據其具體目標獲得定制化的治療方案。"
+      }
+    },
+    "credentials": {
+      "title": "專業資質",
+      "phd": {
+        "title": "臨床心理學博士",
+        "subtitle": "專業研究大學"
+      },
+      "licensed": {
+        "title": "執業臨床心理學家",
+        "subtitle": "州委員會執照 #12345"
+      },
+      "cbt": {
+        "title": "認證認知行為治療師",
+        "subtitle": "CBT 認證委員會"
+      },
+      "experience": {
+        "title": "10 年以上經驗",
+        "subtitle": "服務於多元化的客戶群體"
+      }
+    },
+    "whyChooseUs": {
+      "title": "為什麼選擇我們？",
+      "confidential": "保密且安全的諮詢環節",
+      "flexible": "灵活的預約安排",
+      "virtual": "提供面對面及遠程諮詢",
+      "insurance": "接受大多數保險計劃"
+    }
+  },
+  "services": {
+    "hero": {
+      "title": "我們的服務",
+      "description": "旨在滿足您獨特需求的專業心理服務",
+      "whatToExpect": {
+        "title": "您可以期待什麼",
+        "description": "在您的第一次訪問中，我們將進行全面的評估，以便深入了解您的需求。"
+      },
+      "steps": {
+        "step1": {
+          "number": "1",
+          "title": "預約",
+          "description": "通過在線或電話預約您的諮詢"
+        },
+        "step2": {
+          "number": "2",
+          "title": "見面",
+          "description": "通過面對面或遠程參加您的首次諮詢"
+        },
+        "step3": {
+          "number": "3",
+          "title": "評估",
+          "description": "我們會了解您的目標並制定計劃"
+        },
+        "step4": {
+          "number": "4",
+          "title": "成長",
+          "description": "開啟您的心理健康之旅"
+        }
+      },
+      "cta": {
+        "title": "準備好開始您的旅程了嗎？",
+        "description": "立即聯繫我們預約諮詢，邁向更好心理健康的第一步。",
+        "button": "聯繫我們"
+      }
+    }
+  },
+  "contact": {
+    "hero": {
+      "title": "聯繫我們",
+      "description": "我們很樂意聽到您的聲音。聯繫我們，開啟心理健康之旅。"
+    },
+    "getInTouch": {
+      "title": "與我們聯繫",
+      "description": "無論您是準備預約還是對我們的服務有疑問，請隨時與我們聯繫。我們隨時為您提供幫助。"
+    },
+    "contactInfo": {
+      "email": {
+        "title": "電子郵件",
+        "placeholder": "abc@tj.com"
+      },
+      "hours": {
+        "title": "辦公時間",
+        "weekdays": "週一至週五: 9:00 AM - 6:00 PM",
+        "saturday": "週六: 需預約",
+        "sunday": "週日: 休息"
+      },
+      "location": {
+        "title": "辦公地址",
+        "address": "健康路 123 號, 100 室",
+        "cityState": "城市, 州 12345"
+      }
+    },
+    "sendMessage": {
+      "title": "給我們留言",
+      "emailLabel": "您的電子郵件",
+      "emailButton": "點擊給我們發郵件",
+      "note": "注：如需緊急協助，請直接發送電子郵件。我們通常會在 24-48 個工作小時內回覆。"
+    },
+    "faq": {
+      "title": "常見問題解答",
+      "schedule": {
+        "question": "如何預約諮詢？",
+        "answer": "只需通過 abc@tj.com 發送電子郵件，告知我們您方便的時間，我們會在 24-48 小時內給您回覆。"
+      },
+      "virtual": {
+        "question": "你們提供遠程諮詢嗎？",
+        "answer": "是的！我們提供面對面和遠程視頻諮詢，以滿足您的需求和偏好。"
+      },
+      "firstSession": {
+        "question": "第一次諮詢會是什麼樣的？",
+        "answer": "第一次諮詢是一次評估，我們會討論您的顧慮、目標和背景，從而制定個性化的治療計劃。"
+      },
+      "confidentiality": {
+        "question": "我的信息是保密的嗎？",
+        "answer": "當然。所有客戶信息都是嚴格保密的，並受到 HIPAA 準則的保護。"
+      }
+    }
+  },
+  "privacy": {
+    "hero": {
+      "title": "隱私政策",
+      "description": "您的隱私對我們至關重要。本政策說明了我們如何保護您的信息。"
+    },
+    "sections": {
+      "section1": {
+        "title": "1. 我們收集的信息",
+        "intro": "我們收集您直接向我們提供的信息，例如：",
+        "list": [
+          "通過電子郵件或聯繫表單聯繫我們",
+          "預約諮詢",
+          "使用我們的網站"
+        ],
+        "detail": "這可能包括您的姓名、電子郵件地址、電話號碼以及您選擇提供的任何其他信息。"
+      },
+      "section2": {
+        "title": "2. 我們如何使用您的信息",
+        "intro": "我們使用收集到的信息來：",
+        "list": [
+          "響應您的諮詢並提供客戶支持",
+          "安排和管理預約",
+          "就我們的服務與您進行溝通",
+          "改進我們的網站和服務",
+          "履行法律義務"
+        ]
+      },
+      "section3": {
+        "title": "3. 信息共享",
+        "text": "我們不會向外部第三方出售、交易或轉讓您的個人信息。我們可能會與協助我們運營網站和開展業務的服務提供商共享信息，只要這些提供商同意對這些信息進行保密。"
+      },
+      "section4": {
+        "title": "4. 數據安全",
+        "text": "我們採取適當的安全措施來保護您的個人信息。然而，任何互聯網傳輸或電子存儲的方法都不是 100% 安全的，因此我們無法保證絕對的安全。"
+      },
+      "section5": {
+        "title": "5. 您的權利",
+        "intro": "您有權：",
+        "list": [
+          "訪問我們持有的關於您的個人信息",
+          "要求更正不準確的信息",
+          "要求刪除您的個人信息",
+          "退訂營銷類通信"
+        ]
+      },
+      "section6": {
+        "title": "6. 第三方鏈接",
+        "text": "我們的網站可能包含指向第三方網站的鏈接。我們無法控制這些網站的内容或做法，並對其隱私政策不承擔責任。"
+      },
+      "section7": {
+        "title": "7. 本政策的變更",
+        "text": "我們可能會不時更新此隱私政策。我們將通過在此頁面發布新政策並更新「最後更新」日期來通知您任何更改。"
+      },
+      "section8": {
+        "title": "8. 聯繫我們",
+        "intro": "如果您對本隱私政策有任何疑問，請聯繫我們：",
+        "list": [
+          "電子郵件: abc@tj.com",
+          "地址: 健康路 123 號, 100 室, 城市, 州 12345"
+        ]
+      }
+    },
+    "footer": {
+      "lastUpdated": "最後更新: 2026 年 4 月"
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "博客",
+      "description": "有關心理健康和身心健康的最新洞察與資源"
+    },
+    "pagination": {
+      "previous": "上一頁",
+      "next": "下一頁",
+      "of": "共"
+    }
+  },
+  "footer": {
+    "quickLinks": "快速鏈接",
+    "contact": "聯繫方式",
+    "copyright": "© {{year}} TJ 心理諮詢. 保留所有權利。",
+    "email": "電子郵件: abc@tj.com",
+    "hours": "週一至週五: 9:00 AM - 6:00 PM",
+    "saturday": "週六: 需預約"
+  },
+  "common": {
+    "readMore": "閱讀更多",
+    "learnMore": "了解更多",
+    "viewDetails": "查看詳情",
+    "close": "關閉",
+    "openMenu": "打開菜單",
+    "closeMenu": "關閉菜單",
+    "search": "搜索",
+    "loading": "加載中...",
+    "noResults": "未找到結果",
+    "backToTop": "返回頂部",
+    "share": "分享",
+    "comments": "評論",
+    "postedOn": "發布於",
+    "byAuthor": "作者",
+    "tags": "標籤",
+    "newsletter": "訂閱通訊",
+    "subscribe": "訂閱",
+    "subscribePlaceholder": "輸入您的電子郵件",
+    "subscribeButton": "訂閱",
+    "404": {
+      "title": "頁面未找到",
+      "description": "抱歉，您查找的頁面不存在。",
+      "home": "返回首頁"
+    }
+  }
+}
